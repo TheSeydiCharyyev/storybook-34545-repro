@@ -1,0 +1,20 @@
+{
+  "name": "sb-34545-repro",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "storybook": "storybook dev -p 6007 --no-open",
+    "build-storybook": "storybook build"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@storybook/addon-docs": "^10",
+    "@storybook/react-vite": "^10",
+    "storybook": "^10",
+    "vite": "^5"
+  }
+}
